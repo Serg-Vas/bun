@@ -1,0 +1,10 @@
+bun init
+bun build .\server\main.ts
+bun build --help
+
+bun build --outfile=bundle.js ./server/main.ts
+bun run build-server
+bun run build-client
+*or
+bun build-server
+bun build-client

@@ -1,0 +1,16 @@
+{
+  "name": "bun",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+   "scripts": {
+    "build-client": "bun build --outfile=../../txData/QBCore_518B9C.base/resources/bun/client/main.js ./client/main.ts",
+    "build-server": "bun build --outfile=../../txData/QBCore_518B9C.base/resources/bun/server/main.js ./server/main.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

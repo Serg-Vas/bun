@@ -1,0 +1,1 @@
+bun build --outfile=../../txData/QBCore_518B9C.base/resources/bun/server/main.js ./server/main.ts
